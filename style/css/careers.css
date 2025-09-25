@@ -1,0 +1,352 @@
+/* who we are */
+.who_we_are {
+    background-color: #c2b39c;
+    position: relative;
+    padding: 70px 0;
+}
+
+.who_we_are article {
+    font-size: 30px;
+    font-family: "KelsonSans", sans-serif;
+    color: #4c463e;
+}
+
+.who_we_are-bottomImage {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+
+
+/* What We Expect */
+.our_view {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.our_view .image_content {
+    position: relative;
+    border-radius: 25px;
+    background-size: cover;
+    background-position: center center;
+    background-image: url("../../assets/images/about/faith-action-thing-01.png");
+    padding: 150px 0;
+}
+.our_view .top-title{
+    font-size: 40px;
+    position: relative;
+    color: white;
+    text-align: center;
+    z-index: 2;
+    padding-bottom: 70px;
+}
+.our_view .content {
+    position: relative;
+    color: white;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+    padding: 0 70px;
+}
+
+.our_view .content h3 {
+    color: white;
+    margin-bottom: 35px;
+}
+
+.our_view .content article {
+    font-family: "TitilliumWeb", sans-serif;
+    font-size: 16px;
+    color: white;
+    font-weight: 400;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    z-index: 0;
+    border-radius: 25px;
+}
+
+.expect-icon {
+    height: 50px;
+    margin-bottom: 15px;
+}
+
+
+/* How to Apply */
+
+.contact {
+    margin: 60px 0 100px;
+}
+
+.contact-container {
+    background-color: #f2f2f2;
+    padding: 3rem;
+    border-radius: 12px;
+    width: 100%;
+}
+
+.contact-container h1 {
+    font-size: 50px;
+    font-weight: bold;
+    color: #0f145b;
+    font-family: "KelsonSans";
+    margin-bottom: 1rem;
+}
+
+.description {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 2rem;
+    font-family: "TitilliumWeb";
+    line-height: 1.6;
+}
+
+.contact-form .row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-form .form-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form label {
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-size: 24px;
+    font-weight: 500;
+    font-family: "TitilliumWeb";
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.9rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #dcdcdc;
+    font-size: 26px;
+    font-family: "TitilliumWeb";
+}
+
+.contact-form textarea {
+    resize: none;
+}
+
+.input-checkBox{
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.contact-form .full {
+    width: 100%;
+    margin-bottom: 1.5rem;
+}
+
+.submission-container p {
+    color: #333;
+    font-size: 20px;
+    font-weight: normal;
+    font-family: "TitilliumWeb";
+}
+
+.upload-btn-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.upload-btn {
+    border: none;
+    color: #666;
+    background-color: #dbdbdb;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-family: "TitilliumWeb";
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.upload-btn .upload-icon {
+    width: 20px;
+}
+
+.upload-btn-wrapper input[type=file] {
+    font-size: 100px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.send-button {
+    background-color: #4C463E;
+    color: white;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-family: "TitilliumWeb";
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.send-button:hover {
+    background-color: #2e2620;
+}
+
+
+
+@media (max-width: 991px) {
+
+    .who_we_are article {
+        font-size: 30px;
+    }
+
+    /* What We Expect */
+
+    .contact {
+        margin: 40px 0 60px;
+    }
+
+    .contact-container h1 {
+        font-size: 40px;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .contact-form label {
+        font-size: 22px;
+    }
+
+    .submission-container p {
+        font-size: 20px;
+    }
+
+    .upload-btn {
+        font-size: 20px;
+    }
+
+    .upload-btn .upload-icon {
+        width: 15px;
+    }
+
+    .send-button {
+        font-size: 22px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* who we are */
+    .who_we_are {
+        padding: 60px 0;
+    }
+
+    .who_we_are article {
+        font-size: 20px;
+    }
+
+    /* What We Expect */
+    .our_view {
+        margin-bottom: 80px;
+    }
+
+    .our_view .image_content {
+        padding: 90px 0;
+    }
+
+    .our_view .content {
+        padding: 0 50px;
+    }
+
+    .our_view .content h3 {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    .our_view .content article {
+        font-size: 18px;
+    }
+
+    /* How to Apply */
+
+    .contact {
+        margin: 30px 0 40px;
+    }
+
+    .contact-container {
+        padding: 2rem;
+    }
+
+
+    .contact-container h1 {
+        font-size: 32px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .contact-form label {
+        font-size: 18px;
+    }
+
+    .submission-container p {
+        font-size: 16px;
+    }
+
+    .upload-btn {
+        font-size: 16px;
+    }
+
+    .upload-btn .upload-icon {
+        width: 12px;
+    }
+
+    .send-button {
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    /* who we are */
+    .who_we_are {
+        padding: 50px 0;
+    }
+
+    /* What We Expect */
+    .our_view {
+        margin-bottom: 70px;
+    }
+
+    .our_view .content {
+        padding: 0 25px;
+    }
+
+    .our_view .image_content {
+        padding: 50px 0;
+    }
+}

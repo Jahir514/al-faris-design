@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-bf366f30-3342-4402-b8d0-1f248dea352c" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43.997732 43.997568">
+  <defs>
+    <style>
+      .uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="uuid-66d2006d-ca87-491d-9977-36e8b4c53ae1" data-name="Layer 1">
+    <g id="uuid-1e2834c6-ea15-4ca2-8da5-f7d8f1d8be07" data-name="graph-bar-increase--up-product-performance-increase-arrow-graph-business-chart">
+      <path id="uuid-cbc1deb5-c040-43a5-8c35-2178bca8a51c" data-name="Vector" class="uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2" d="M28.831619,42.497568v-22.075635h13.665796v22.075635"/>
+      <path id="uuid-24544b74-819c-4b8b-88e0-469133c759a7" data-name="Vector 2" class="uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2" d="M15.165604,42.497568v-16.556727h13.665733v16.556727"/>
+      <path id="uuid-67cdc558-852a-49c0-a475-6a7c6b42a283" data-name="Vector 3" class="uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2" d="M1.5,42.497568v-11.826233h13.66573v11.826233"/>
+      <path id="uuid-6eb0f411-9222-4448-b56c-b36849fa55da" data-name="Vector 4" class="uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2" d="M1.500123,19.821759L42.497732,5.507096"/>
+      <path id="uuid-145d8f3b-a22e-4688-92dd-f6477569371e" data-name="Vector 5" class="uuid-07fcbd4f-8b2d-4389-92e7-040d749fb9e2" d="M34.381467,1.5l8.116264,3.976033-3.940818,8.159092"/>
+    </g>
+  </g>
+</svg>

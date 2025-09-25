@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-adf408b8-b97e-4167-888f-601523d3a1b6" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 24">
+  <defs>
+    <style>
+      .uuid-f0ba4053-9728-4abb-bbf2-4824510ec07e {
+        fill: #666;
+        fill-rule: evenodd;
+      }
+    </style>
+  </defs>
+  <g id="uuid-08c59fdb-67f6-4c04-b5c9-0ec143ac5eeb" data-name="Layer 1">
+    <path class="uuid-f0ba4053-9728-4abb-bbf2-4824510ec07e" d="M8.9393.43934c.5858-.585787,1.5356-.585787,2.1214,0l5,5-2.1214,2.12132-2.4393-2.439341v10.87868h-3V5.12132l-2.43934,2.43934-2.12132-2.12132L8.9393.43934ZM0,19v3.5c0,.8284.67157,1.5,1.5,1.5h17c.8284,0,1.5-.6716,1.5-1.5v-3.5h-3v2H3v-2H0Z"/>
+  </g>
+</svg>

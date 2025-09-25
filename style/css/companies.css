@@ -1,0 +1,240 @@
+.companies-concern {
+  padding: 75px 0;
+  width: 100%;
+}
+.companies-concern .companies-title {
+  color: #0f145b;
+  font-size: 30px;
+  line-height: 48px;
+  font-weight: bold;
+  font-family: "KelsonSans", sans-serif;
+  margin-bottom: 35px;
+  text-align: center;
+}
+.companies-concern article {
+  color: #666666;
+  font-size: 16px;
+  font-family: "TitilliumWeb", sans-serif;
+  margin-bottom: 40px;
+}
+.sister-concern {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+.concern {
+  position: relative;
+  border-radius: 25px;
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+}
+.concern-1 {
+  background-image: url("../../assets/images/companies/bg-1.jpg");
+}
+.concern-2 {
+  background-image: url("../../assets/images/companies/industrial-car.png");
+}
+.concern-3 {
+  background-image: url("../../assets/images/companies/bg-3.webp");
+}
+.concern-4 {
+  background-image: url("../../assets/images/companies/bg-4.jpg");
+}
+.concern-5 {
+  background-image: url("../../assets/images/companies/bg-4.jpg");
+}
+.concern-6 {
+  background-image: url("../../assets/images/companies/bg-5.png");
+}
+.concern-7 {
+  background-image: url("../../assets/images/companies/industrial-car.png");
+}
+.concern-8 {
+  background-image: url("../../assets/images/companies/bg-3.webp");
+}
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  top: 0;
+  left: 0;
+  z-index: 0;
+  border-radius: 25px;
+}
+.content {
+  padding: 50px 35px;
+  position: relative;
+  z-index: 2;
+}
+.content-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.concern-logo img {
+  height: 40px;
+}
+.arrow-right img {
+  height: 40px;
+  cursor: pointer;
+}
+.concern-name {
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 36px;
+  font-weight: bold;
+  font-family: "KelsonSans", sans-serif;
+  margin-bottom: 20px;
+  text-align: left;
+}
+.concern .content-middle article {
+  min-height: 100px;
+  font-size: 16px;
+  font-family: "TitilliumWeb", sans-serif;
+  font-weight: normal;
+  color: #ffffff;
+}
+.content-bottom {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.concern-tag {
+  padding: 10px 15px;
+  border-radius: 15px;
+  background-color: #c2b49d;
+  border: none;
+  font-size: 14px;
+  line-height: 16px;
+  color: #4c463e;
+  font-family: "TitilliumWeb", sans-serif;
+}
+.concern-tag:focus-visible {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* values client */
+.valued_client {
+  padding: 200px 0 0;
+  position: relative;
+  background-color: #f4f4f4;
+}
+.valued_client-topImage {
+  width: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.valued_client .blue-logo {
+  width: 100px;
+  margin-bottom: 50px;
+}
+.valued_client .heading h2 {
+  color: #0f145b;
+  font-size: 30px;
+  font-family: "KelsonSans", sans-serif;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+.valued_client .heading article {
+  color: #666666;
+  font-size: 16px;
+  font-family: "TitilliumWeb", sans-serif;
+  margin-bottom: 85px;
+}
+.valued_client-bottomImage {
+  width: 100%;
+  margin-top: 100px;
+}
+
+/* swiper  */
+
+.slider-container {
+  position: relative;
+  padding: 0 60px;
+}
+
+.swiper-slide {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+.swiper-slide img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.swiper-button-custom-prev,
+.swiper-button-custom-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  cursor: pointer;
+}
+
+.swiper-button-custom-prev {
+  left: 0;
+}
+
+.swiper-button-custom-next {
+  right: 0;
+}
+
+.swiper-button-custom-prev img,
+.swiper-button-custom-next img {
+  width: 40px;
+  transition: opacity 0.2s ease;
+}
+
+.swiper-button-custom-prev img:hover,
+.swiper-button-custom-next img:hover {
+  opacity: 1;
+}
+
+@media (max-width: 991px) {
+  .sister-concern {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .swiper-button-custom-prev img,
+  .swiper-button-custom-next img {
+    width: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .valued_client {
+    padding: 150px 0 0;
+}
+  .concern-logo img {
+    height: 20px;
+  }
+  .arrow-right img {
+    height: 20px;
+  }
+  .valued_client .blue-logo {
+    width: 80px;
+    margin-bottom: 40px;
+}
+}
+
+@media (max-width: 576px) {
+  .content {
+    padding: 30px 25px;
+  }
+  .valued_client {
+    padding: 100px 0 0;
+}
+  .swiper-button-custom-prev img,
+  .swiper-button-custom-next img {
+    width: 20px;
+  }
+}

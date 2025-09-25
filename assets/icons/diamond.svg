@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-82519c16-62f9-40c7-85da-e33b6f22eadf" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 51.451755 43.997568">
+  <defs>
+    <style>
+      .uuid-db26f5be-16ca-4e27-a61f-5ec13b2a7acf {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="uuid-c191d3ac-16fc-4f19-aef1-7b2d91166853" data-name="Layer 1">
+    <g id="uuid-21ba4491-aed7-47ea-b427-fc358587022c" data-name="diamond-2--diamond-money-payment-finance-wealth-jewelry">
+      <path id="uuid-5cab7da1-cddb-4a20-8a4a-9a7cc5ea6cef" data-name="Vector" class="uuid-db26f5be-16ca-4e27-a61f-5ec13b2a7acf" d="M39.28634,1.5H12.165405c-.62525.017256-1.237679.182216-1.787792.481498-.550113.299245-1.022405.724502-1.378786,1.241257L2.218628,12.660507c-.503461.71522-.754896,1.579002-.714401,2.454227.040494.87526.370599,1.711835.937924,2.377002l20.340619,23.556755c.348256.451348.794458.816224,1.304542,1.067427s1.070558.381649,1.638524.381649,1.12844-.130446,1.638524-.381649.956286-.616083,1.304542-1.067427l20.340571-23.556755c.567256-.665167.897474-1.50174.9381-2.377002.040254-.875223-.21095-1.739005-.714476-2.454227l-6.780254-9.437752c-.356307-.516755-.828522-.942012-1.378635-1.241257-.550113-.299282-1.162841-.464242-1.787867-.481498Z"/>
+      <path id="uuid-77e4cd2c-2f6a-4e36-8aea-6364e58afc5a" data-name="Vector 2" class="uuid-db26f5be-16ca-4e27-a61f-5ec13b2a7acf" d="M23.787918,1.5l-9.094006,14.178486,11.032073,26.819082"/>
+      <path id="uuid-2416fd85-ac79-4960-8814-9fcae459da99" data-name="Vector 3" class="uuid-db26f5be-16ca-4e27-a61f-5ec13b2a7acf" d="M27.775714,1.5l9.056737,14.178486-11.106616,26.819082"/>
+      <path id="uuid-86a7043c-63ed-4d02-b46e-d66dcea9dc26" data-name="Vector 4" class="uuid-db26f5be-16ca-4e27-a61f-5ec13b2a7acf" d="M1.574615,15.700066h48.302513"/>
+    </g>
+  </g>
+</svg>

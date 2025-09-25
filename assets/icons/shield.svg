@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-e4b0cfdb-3d56-4896-9902-3d705627f9d6" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 43.493689 45.180926">
+  <defs>
+    <style>
+      .uuid-a1743678-d2ba-4f92-8e7a-c8317d1f7fc8 {
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      .uuid-a1743678-d2ba-4f92-8e7a-c8317d1f7fc8, .uuid-9dfc8960-7c09-4be6-a959-460729c6bf00 {
+        fill: none;
+        stroke: #fff;
+        stroke-width: 3px;
+      }
+
+      .uuid-9dfc8960-7c09-4be6-a959-460729c6bf00 {
+        stroke-linecap: square;
+      }
+    </style>
+  </defs>
+  <g id="uuid-a4b37fef-3613-4cac-860b-2989171de6d9" data-name="Layer 1">
+    <g>
+      <g id="uuid-1511a9f1-2b12-4f62-8d05-334a9362670b" data-name="shield-2--shield-protection-security-defend-crime-war-cover">
+        <path id="uuid-16dd46ba-84f1-4022-8e59-60d4588a335d" data-name="Vector 3701" class="uuid-a1743678-d2ba-4f92-8e7a-c8317d1f7fc8" d="M41.993689,17.74924v-6.125818c0-1.863654-1.510751-3.374474-3.374474-3.374474h-3.701461c-3.064901,0-6.038622-1.043117-8.432002-2.957828l-4.738908-3.791121-4.738908,3.791154c-2.393379,1.914677-5.367102,2.957794-8.432069,2.957794h-3.701393c-1.863654,0-3.374474,1.51082-3.374474,3.374474v6.125818c0,12.265439,8.347639,22.956748,20.246845,25.931686,11.899072-2.974938,20.246845-13.666251,20.246845-25.931686Z"/>
+      </g>
+      <polyline class="uuid-9dfc8960-7c09-4be6-a959-460729c6bf00" points="14.302757 24.944527 20.4687 29.970201 30.745273 17.02172"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,361 @@
+.philosophy {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.philosophy .heading h2 {
+  color: #0f145b;
+  margin-bottom: 40px;
+}
+.philosophy .heading p {
+  text-align: left;
+  color: #666666;
+  margin-bottom: 85px;
+}
+.philosophy .content {
+  background-color: #0f145b;
+  padding: 30px;
+  position: relative;
+  max-width: 500px;
+  border-radius: 20px;
+}
+.philosophy .content .content-icon img {
+  width: auto;
+  height: 60px;
+  margin-bottom: 20px;
+}
+.philosophy .content .content-title {
+  color: white;
+  margin-bottom: 20px;
+}
+.philosophy .content .content-text {
+  color: white;
+  margin-bottom: 20px;
+}
+.philosophy .content .content-img {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: -2px;
+}
+
+.box-container {
+  width: 100%;
+  color: white;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  padding: 60px 30px;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  margin-bottom: 30px;
+}
+.box-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.65);
+  z-index: 1;
+}
+
+.box-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 2;
+  padding: 0;
+  margin: 0;
+}
+
+.box-header {
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.box-header h1 {
+  margin-bottom: 20px;
+}
+
+.box-header p {
+  color: white;
+  margin-bottom: 30px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  z-index: 2;
+}
+
+.card-header {
+  background-color: white;
+  padding: 15px 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+}
+.box-2nd .card-header {
+  justify-content: space-between;
+}
+.box-3rd .card-header {
+  padding: 25px 20px 15px;
+}
+.card-header span {
+  font-family: "TitilliumWeb", sans-serif;
+  font-size: 16px;
+  color: #4c463e;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.card-body {
+  background-color: white;
+  color: #4c463e;
+  padding-top: 0;
+}
+.box-2nd .card-body {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+.box-3rd .card-body {
+  padding: 0 25px 25px 25px;
+}
+.card-body-1 {
+  display: flex;
+  gap: 20px;
+  justify-content: start;
+  align-items: center;
+  padding-top: 16px;
+}
+.card-body-icon img {
+  width: 30px;
+}
+.card-body-content1 {
+  font-family: "TitilliumWeb", sans-serif;
+  font-size: 16px;
+  color: #4c463e;
+  font-weight: bold;
+  line-height: 1.6;
+}
+.card-body-content {
+  font-family: "TitilliumWeb", sans-serif;
+  font-size: 16px;
+  color: #4c463e;
+  font-weight: 400;
+  line-height: 1.6;
+}
+.card-body-1 .card-body-content {
+  padding: 0;
+  font-weight: 700;
+}
+.card-acordion .card-body {
+  display: none;
+}
+.card-acordion.active .card-body {
+  display: block;
+  max-height: 500px;
+}
+
+.toggle-btn {
+  transition: opacity 0.3s ease;
+}
+
+.card.active .toggle-btn.plus {
+  display: none;
+  opacity: 0;
+}
+
+.card:not(.active) .toggle-btn.minus {
+  display: none;
+  opacity: 0;
+}
+
+/* commitee */
+
+.commitee {
+  background-color: #c2b39c;
+  position: relative;
+  padding: 100px 0;
+}
+.commitee h3 {
+  color: #4c463e;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.commitee article {
+  font-size: 20px;
+  line-height: 30px;
+  font-family: "KelsonSans", sans-serif;
+  color: #4c463e;
+}
+.commitee-bottomImage {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 50px;
+}
+
+.core_value {
+  padding: 100px 0 0;
+}
+.core_value-bottomImage {
+  width: 100%;
+  margin-top: 100px;
+}
+.core_value .blue-logo {
+  width: 100px;
+  margin-bottom: 50px;
+}
+.core_value .heading h2 {
+  color: #0f145b;
+  margin-bottom: 40px;
+}
+.core_value .heading p {
+  color: #666666;
+  margin-bottom: 85px;
+}
+.core_value .content {
+  background-color: #0f145b;
+  padding: 70px 45px;
+  position: relative;
+  max-width: 500px;
+  border-radius: 20px;
+}
+.core_value .content .content-title {
+  font-family: "KelsonSans", sans-serif;
+  font-size: 24px;
+  color: white;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+.core_value .content .content-text {
+  font-family: "TitilliumWeb", sans-serif;
+  font-size: 16px;
+  color: white;
+  margin-bottom: 15px;
+}
+.core_value .content .content-img {
+  position: absolute;
+  width: 100%;
+  bottom: 0;
+  left: -2px;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .core_value-bottomImage {
+    margin-top: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .philosophy {
+    padding: 50px 0;
+  }
+  /* philosophy */
+  .philosophy .heading h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .philosophy .heading p {
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+  .philosophy .content .content-icon img {
+    height: 50px;
+  }
+  .philosophy .content .content-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+  .philosophy .content .content-text {
+    font-size: 18px;
+  }
+  /* box */
+  .box-container {
+    padding: 30px 15px;
+  }
+  .box-header h1 {
+    font-size: 28px;
+    line-height: 35px;
+  }
+  .box-header p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+  .card-body-content {
+    font-size: 18px;
+    line-height: 1.4;
+  }
+
+  /* commitee */
+
+  .commitee {
+    padding: 70px 0;
+  }
+  .commitee h3 {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .commitee article {
+    font-size: 20px;
+  }
+  .commitee-bottomImage {
+    height: 30px;
+  }
+  /* core value */
+  .core_value {
+    padding: 80px 0 0;
+  }
+  .core_value .blue-logo {
+    width: 80px;
+    margin-bottom: 40px;
+  }
+  .core_value .heading h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+  }
+  .core_value .heading p {
+    font-size: 18px;
+    margin-bottom: 60px;
+  }
+  .core_value .content {
+    padding: 40px 25px;
+  }
+  .core_value .content .content-icon img {
+    width: 55px;
+  }
+  .core_value-bottomImage {
+    margin-top: 60px;
+  }
+}
+
+@media (max-width: 500px) {
+  /* who we are */
+  .commitee {
+    padding: 50px 0;
+  }
+  .commitee h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+  }
+  .commitee article {
+    font-size: 18px;
+  }
+  /* core value */
+  .core_value {
+    padding: 70px 0 0;
+  }
+  .core_value-bottomImage {
+    margin-top: 50px;
+  }
+}
